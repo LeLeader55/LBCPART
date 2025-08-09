@@ -1,0 +1,226 @@
+// HOTEL
+[`Équipements de cuisson : four à pizza, four mixte, friteuse, plancha, crêpière, grill, plaque à snacker
+
+Mobilier professionnel : table inox, chaises bistrot, comptoir de bar, tabouret de bar
+
+Froid commercial : chambre froide, vitrine réfrigérée, armoire frigorifique, saladette
+
+Petit matériel de cuisine : robot coupe, mixeur plongeant, trancheuse, batteur, pétrin
+
+Laverie : lave-vaisselle professionnel, plonge inox, égouttoir
+
+Accessoires de service : bain-marie, distributeur de boissons, fontaine à eau
+
+Matériel de boulangerie/pâtisserie : façonneuse, laminoir, chambre de pousse​`,
+
+`Mobilier professionnel : banquette, tabouret de bar, table de terrasse, chaise empilable, meuble de rangement inox
+
+Équipements de cuisson : four à convection, friteuse double, grill panini, plaque vitrocéramique, cuiseur vapeur
+
+Froid commercial : vitrine réfrigérée, armoire positive, congélateur coffre, saladette, machine à glaçons
+
+Petit matériel de cuisine : mixeur plongeant, robot multifonction, trancheuse à jambon, batteur professionnel, presse-agrumes
+
+Laverie : lave-verres, plonge inox, égouttoir, adoucisseur d'eau
+
+Accessoires de service : bain-marie, distributeur de boissons, fontaine à eau, chariot de service
+
+Matériel de boulangerie/pâtisserie : pétrin, laminoir, chambre de pousse, four pâtissier`
+
+
+]
+
+
+// AGRICOLE 
+
+TITLEHP=[
+    'Optimiseur de centrale froide - 100% pris en charge',
+    'Solution de régulation de Groupe froid - 100% Pris en charge',
+    'Optimiseur de groupe froid - 100% pris en charge',
+    '100% PRIS EN CHARGE - Optimiseur de groupes froids',
+    'Optimiseur de groupe froid - 100% pris en charge',
+    '100% pris en charge : Optimiseur de groupe froid',
+      'Dispositif d’optimisation des groupes froids - Prise en charge totale',
+  'Réduction énergétique groupe froid - Aide 100% disponible',
+  'Optimiseur énergétique chambre froide - 100% financé',
+  'Installation gratuite : optimiseur groupe froid',
+  'Groupe froid : installez un optimiseur 100% subventionné',
+  'Optimisation énergétique frigorifique - Prise en charge intégrale',
+  '100% Pris en charge - Régulateur de Groupe froid',
+  'Régulation de Groupe froid - 100% Pris en charge',
+  'Optimiseur groupes froids 100% Pris en charge',
+  `Régulation de Groupe froid - 100% Pris en charge`,
+    ]
+
+    texteHP=[
+        `🔥 Diminuez vos consommations énergétiques sans frais !
+
+100% pris en charge grâce aux Certificats d'Économies d'Énergie (CEE).
+
+🔹 Quels sont les bénéfices ?
+✔️ Réduction immédiate de votre consommation énergétique
+✔️ Optimisation du fonctionnement des compresseurs en ajustant automatiquement la pression de condensation
+✔️ Allongement de la durée de vie de vos équipements (moins d’usure sur les compresseurs et condensateurs)
+✔️ Système adaptable à votre installation frigorifique existante
+
+📌 Pour qui ?
+Vous disposez d’un groupe froid ou d’une centrale frigorifique équipée de compresseurs ?
+✔️ Industrie agroalimentaire (chambres froides, stockage de denrées périssables)
+✔️ Exploitation agricole (tanks à lait, serres climatisées, chambres froides pour fruits et légumes)
+✔️ Commerces et grandes surfaces (supermarchés, boucheries, poissonneries)
+✔️ Secteur logistique (entrepôts frigorifiques, plateformes de distribution)
+✔️ Restauration et métiers de bouche (hôtels, restaurants, traiteurs)
+✔️ Tout professionnel utilisant du froid industriel ou commercial
+
+📞 Contactez-nous dès maintenant pour vérifier votre éligibilité ou laissez-nous vos coordonnées !
+
+⚠️ Uniquement pour groupes froids avec compresseurs. Vérifiez votre éligibilité dès aujourd’hui !
+
+-------------------------------------------------------
+
+`,
+
+ `🔥 Diminuez vos consommations énergétiques sans frais !
+
+100% pris en charge grâce aux Certificats d'Économies d'Énergie (CEE).
+
+🔹 Quels sont les bénéfices ?
+✔️ Réduction immédiate de votre consommation énergétique
+✔️ Optimisation du fonctionnement des compresseurs en ajustant automatiquement la pression de condensation
+✔️ Allongement de la durée de vie de vos équipements (moins d’usure sur les compresseurs et condensateurs)
+✔️ Système adaptable à votre installation frigorifique existante
+
+Vous disposez d’un groupe froid ou d’une centrale frigorifique équipée de compresseurs ?
+
+📞 Contactez-nous dès maintenant pour vérifier votre éligibilité ou laissez-nous vos coordonnées !
+
+⚠️ Uniquement pour groupes froids avec compresseurs. Vérifiez votre éligibilité dès aujourd’hui !
+
+-------------------------------------------------------`,
+
+
+
+
+
+
+
+`Entreprises possédant un groupe froid ou une centrale frigorifique ? Diminuez vos consommations énergétiques sans frais !
+
+💡 Nous proposons l’installation d’un système de Haute Pression Flottante (HPF), 100% pris en charge grâce aux Certificats d'Économies d'Énergie (CEE).
+
+🔹 Quels sont les bénéfices ?
+✔️ Réduction immédiate de votre consommation énergétique
+✔️ Optimisation du fonctionnement des compresseurs en ajustant automatiquement la pression de condensation
+✔️ Allongement de la durée de vie de vos équipements (moins d’usure sur les compresseurs et condensateurs)
+✔️ Système adaptable à votre installation frigorifique existante
+
+📌 Pour qui ?
+🚛 Toute entreprise disposant d’un groupe froid ou d’une centrale frigorifique équipée de compresseurs !
+✔️ Industrie agroalimentaire (chambres froides, stockage de denrées périssables)
+✔️ Exploitation agricole (tanks à lait, serres climatisées, chambres froides pour fruits et légumes)
+✔️ Commerces et grandes surfaces (supermarchés, boucheries, poissonneries)
+✔️ Secteur logistique (entrepôts frigorifiques, plateformes de distribution)
+✔️ Restauration et métiers de bouche (hôtels, restaurants, traiteurs)
+✔️ Tout professionnel utilisant du froid industriel ou commercial
+
+📍 Où ?
+✅ Intervention nationale – Nous venons directement sur site pour auditer et installer votre solution !
+
+📞 Contactez-nous dès maintenant pour vérifier votre éligibilité ou laissez-nous vos coordonnées !
+
+⚠️ Attention, l’offre est limitée aux entreprises possédant des groupes froids avec compresseurs. Vérifiez votre éligibilité dès aujourd’hui !Entreprises possédant un groupe froid ou une centrale frigorifique ? Diminuez vos consommations énergétiques sans frais !
+
+💡 Nous proposons l’installation d’un système de Haute Pression Flottante (HPF), 100% pris en charge grâce aux Certificats d'Économies d'Énergie (CEE).
+
+🔹 Quels sont les bénéfices ?
+✔️ Réduction immédiate de votre consommation énergétique
+✔️ Optimisation du fonctionnement des compresseurs en ajustant automatiquement la pression de condensation
+✔️ Allongement de la durée de vie de vos équipements (moins d’usure sur les compresseurs et condensateurs)
+✔️ Système adaptable à votre installation frigorifique existante
+
+📌 Pour qui ?
+🚛 Toute entreprise disposant d’un groupe froid ou d’une centrale frigorifique équipée de compresseurs !
+✔️ Industrie agroalimentaire (chambres froides, stockage de denrées périssables)
+✔️ Exploitation agricole (tanks à lait, serres climatisées, chambres froides pour fruits et légumes)
+✔️ Commerces et grandes surfaces (supermarchés, boucheries, poissonneries)
+✔️ Secteur logistique (entrepôts frigorifiques, plateformes de distribution)
+✔️ Restauration et métiers de bouche (hôtels, restaurants, traiteurs)
+✔️ Tout professionnel utilisant du froid industriel ou commercial
+
+📍 Où ?
+✅ Intervention nationale – Nous venons directement sur site pour auditer et installer votre solution !
+
+📞 Contactez-nous dès maintenant pour vérifier votre éligibilité ou laissez-nous vos coordonnées !
+
+⚠️ Attention, l’offre est limitée aux entreprises possédant des groupes froids avec compresseurs. Vérifiez votre éligibilité dès aujourd’hui !
+
+
+
+`,
+
+
+
+
+
+
+`🔥 Diminuez vos consommations énergétiques sans frais !
+
+100% pris en charge grâce aux Certificats d'Économies d'Énergie (CEE).
+
+🔹 Quels sont les bénéfices ?
+✔️ Réduction immédiate de votre consommation énergétique
+✔️ Optimisation du fonctionnement des compresseurs en ajustant automatiquement la pression de condensation
+✔️ Allongement de la durée de vie de vos équipements (moins d’usure sur les compresseurs et condensateurs)
+✔️ Système adaptable à votre installation frigorifique existante
+
+Vous disposez d’un groupe froid ou d’une centrale frigorifique équipée de compresseurs ?
+
+📞 Contactez-nous dès maintenant pour vérifier votre éligibilité ou laissez-nous vos coordonnées !
+
+⚠️ Uniquement pour groupes froids avec compresseurs. Vérifiez votre éligibilité dès aujourd’hui !
+
+
+
+`,
+
+
+
+
+]
+
+
+
+const motsClesAgricole = [
+  `Tracteur, Tracteur tondeuse, Tracteur vigneron, Tracteur forestier, Tracteur ancien, 
+  Tracteur articulé, Tracteur compact, Tracteur 4x4, Tracteur agricole, Tracteur d'occasion, 
+  Charrue, Herse, Déchaumeur, Cultivateur, Rotavator, Sous-soleuse, Rouleau, Pulvérisateur, Semoir,
+   Faucheuse, Moissonneuse-batteuse, Presse à balles, Andaineur, Faneuse, Ensileuse, Ramasseur de pierres, 
+   Épandeur, Trieur, Cueilleur, Arracheuse, Mélangeuse, Racleur, Nourrisseur, Abreuvoir, Distributeur d'aliments,
+    Pailleuse, Bac à eau, Cornadis, Barrière d'élevage, Silo, Remorque, Benne, Chargeur frontal, Godet, Fourche, 
+    Attelage, Cardan, Pneus agricoles, Poids de roue, Cabine de tracteur, Lame niveleuse, Fendeuse à bois, 
+    Broyeur d'accotement, Faucheuse rotative, Tondeuse autoportée, Treuil forestier, Filet de clôture,
+     Pièces détachées tracteur, Epandeur à fumier, Gyrobroyeur, Toupie béton, Bétonnière, Béquille hydraulique, 
+     Roue de jauge, Roue jumelée, Pulvé porté, Pulvé traîné, Atomiseur, Réservoir gasoil, Cuve à eau, 
+     Cuve engrais, Chariot télescopique, Tasseur d'ensilage, Enrubanneuse, Faucheuse conditionneuse, Distributeur d'engrais, 
+     Rouleau packer, Compresseur agricole, Semis direct, Aile de binage, Semoir monograine`,
+
+
+     `remorque, broyeur, semoir, tank, lait, betaillere, bruleur, epareuse, faucheuse, pulvérisateur, 
+     moissonneuse, batteuse, benne, bitzer, roue, chambres froides, evaporateur, echangeur, fendeuse, 
+     pulvérisateur, herse, foin, pulverisateur, moteur, saelen, bitzer, copeland, melangeur, armoire, 
+     electrique, pulve, separateur, herse, laveuse, planteuse, materiel, plateau, moulin`,
+
+     `remorque, broyeur, semoir, betaillere, bruleur, epareuse, faucheuse, pulvérisateur, moissonneuse, batteuse, benne, 
+     bitzer, roue, evaporateur, echangeur, fendeuse, pulvérisateur, herse, foin, melangeur, armoire, electrique, pulve, 
+     separateur, herse, laveuse, planteuse, materiel, plateau, moulin, chassis, vitrine, gondole, holland, kuhn, faucheuse, 
+     serre, irrigation, maraichage, recolteur, calibreuse, caisse, derouleuse, planteuse regero, effeuilleuse, maraichiere, 
+     irrigation, pulverisateur, tunnel, herse, ensacheuse, peseuse, 
+     calibreur, eplucheur, arroseur, arrosage, enrouleur, laveur, tremie, lame, bineuse, motoculteur, engrais, programmateur`,
+
+
+     `remorque, broyeur, semoir, tank, lait, betaillere, bruleur, epareuse, faucheuse, pulvérisateur, moissonneuse, batteuse,
+      benne, bitzer, roue, chambres froides, evaporateur, echangeur, fendeuse, pulvérisateur, herse, foin, pulverisateur,
+       moteur, saelen, bitzer, copeland, melangeur, armoire, electrique, pulve, separateur, herse, laveuse, planteuse, materiel,
+        plateau, moulin`,
+
+];
